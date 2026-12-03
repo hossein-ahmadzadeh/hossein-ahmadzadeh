@@ -30,8 +30,8 @@ Focused on machine learning engineering, deep learning architectures, computer v
 
 #### 📊 GitHub Activity
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=hossein-ahmadzadeh&show_icons=true&theme=default&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hossein-ahmadzadeh&layout=compact&theme=default&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=hossein-ahmadzadeh&show_icons=true&theme=default&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hossein-ahmadzadeh&layout=compact&theme=default&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 ---
