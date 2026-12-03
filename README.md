@@ -30,7 +30,6 @@ Interested in machine learning, deep learning, computer vision, and NLP.
 
 <p align="left">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=hossein-ahmadzadeh&show_icons=true&theme=default&hide_border=true&include_all_commits=true" height="160" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hossein-ahmadzadeh&layout=compact&theme=default&hide_border=true" height="160" alt="Top Languages"/>
 </p>
 
 ## Contact
