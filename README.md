@@ -1,41 +1,38 @@
-### Hossein Ahmadzadeh (Aso)
-**MSc Student in Data Science & Engineering @ Politecnico di Torino**
+# Hi, I'm Hossein (Aso) 👋
 
-Focused on machine learning engineering, deep learning architectures, computer vision, and applied data analytics—bridging academic research with scalable, production-ready systems.
+MSc student in **Data Science & Engineering** at **Politecnico di Torino**.
 
----
+Interested in machine learning, deep learning, computer vision, and NLP.
 
-#### 🔬 Research & Engineering Focus
-- **Computer Vision & Deep Learning:** Semantic & anomaly segmentation, uncertainty estimation, and multimodal neural architectures (CNN-LSTM, Vision Transformers).
-- **Natural Language Processing & RL:** Deep NLP pipelines, sequence modeling, and reinforcement learning (Policy Gradient & Actor-Critic methods).
-- **Data Engineering & Analytics:** Distributed big data processing, discrete-event simulation, and automated tabular ML workflows.
+📍 Turin, Italy
 
----
+## Projects
 
-#### 🛠️ Technical Stack
+- **Anomaly Segmentation** · Computer Vision
+- **News Classification** · ML / NLP
+- **Big Data & Simulation** · Data Engineering
+
+## Technologies
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
-- **ML & Deep Learning:** PyTorch, PyTorch Lightning, LightGBM, Optuna, Hugging Face, OpenCV
-- **Data & Distributed Systems:** Pandas, NumPy, PySpark, Hadoop, GraphFrames, NetworkX
-- **Visualization & Reporting:** Matplotlib, Seaborn, Plotly, LaTeX
+**Also:** PyTorch Lightning · LightGBM · Optuna · OpenCV · Pandas · NumPy · PySpark · Hadoop · NetworkX · Matplotlib · Plotly
 
----
+## GitHub Stats
 
-#### 📊 GitHub Activity
 <p align="left">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=hossein-ahmadzadeh&show_icons=true&theme=default&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hossein-ahmadzadeh&layout=compact&theme=default&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=hossein-ahmadzadeh&show_icons=true&theme=default&hide_border=true&include_all_commits=true" height="160" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hossein-ahmadzadeh&layout=compact&theme=default&hide_border=true" height="160" alt="Top Languages"/>
 </p>
 
----
+## Contact
 
-#### 📫 Contact & Links
-- **Academic & Business Inquiries:** [hossein.ahmadzadeh.edu@gmail.com](mailto:hossein.ahmadzadeh.edu@gmail.com)
-- **Location:** Turin, Italy
+📫 [Email](mailto:hossein.ahmadzadeh.edu@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hossein-ahmadzadeh-55867b1b8/) · [GitHub](https://github.com/hossein-ahmadzadeh)
